@@ -19,4 +19,11 @@
 9 April 2025 - continued working on admin, user, and seller account creation and interfaces.
 10 Apil 2025 - continued working on the website.
 12 April 2025 - completed database portion of user interfaces, products, sellers, and categories.  Began working on user cart experiences and seller interface. 
-
+14 April 2025 - Continued development of website. 
+21 April 2025 - Continued development of website.
+25 April 2025 - Continued development of website.
+26 April 2025 - Continued development of website.
+28 April 2025 - Continued development of website.
+2 May 2025 - Completed development and testing of the website.
+3 May 2025 - Completed subsequent testing and updated test plan and SRS.
+4 May 2025 - Completed demonstration video and submitted website.
